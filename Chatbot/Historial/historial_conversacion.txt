@@ -1,0 +1,214 @@
+==== Conversación iniciada el Sunday 11 de May de 2025 ====
+Bot: ¡Hola! Soy tu asistente virtual de escritorio. ¿Cómo puedo ayudarte?
+[20:27] Tú: como estas?
+[20:27] Bot: ¡Estoy bien, gracias por preguntar! ¿Y tú?
+[20:27] Tú: adios
+[20:27] Bot: ¡Hasta luego! Que tengas un buen día.
+[20:27] Tú: hola
+[20:27] Bot: ¡Hola! ¿Cómo estás? ¿En qué te puedo asistir?
+[20:27] Tú: que es tiempo
+[20:27] Bot: Soy un chatbot diseñado para ayudarte con cualquier consulta. ¿Sobre qué te gustaría hablar?
+[20:27] Tú: que es mundo?
+Bot: No sé la respuesta. ¿Cómo debería responder a 'que es mundo'?
+[20:27] Tú: un lugar en el que estamos
+[20:27] Tú: un lugar en el que estamos
+Fecha: [Miércoles 3 de diciembre de 2025]
+Bot: ¡Hola! Soy tu asistente virtual de escritorio. ¿Cómo puedo ayudarte?
+Fecha: [Miércoles 3 de diciembre de 2025]
+Bot: ¡Hola! Soy tu asistente virtual de escritorio. ¿Cómo puedo ayudarte?
+[20:32] Tú: que es cruz azul?
+Bot: No sé la respuesta. ¿Cómo debería responder a 'que es cruz azul'?
+[20:32] Tú: el mejor equipo del mundo
+Fecha: [Miércoles 3 de diciembre de 2025]
+Bot: ¡Hola! Soy tu asistente virtual de escritorio. ¿Cómo puedo ayudarte?
+[20:33] Tú: que es cruz azul?
+Bot: No sé la respuesta. ¿Cómo debería responder a 'que es cruz azul'?
+[20:33] Tú: el mejor equipo del mundo
+Fecha: [Miércoles 3 de diciembre de 2025]
+Bot: ¡Hola! Soy tu asistente virtual de escritorio. ¿Cómo puedo ayudarte?
+[20:45] Tú: hola
+[20:45] Bot: ¡Hola! Soy tu chatbot, ¿qué tal?
+[20:46] Tú: como estas?
+[20:46] Bot: ¡Estoy bien, gracias por preguntar! ¿Y tú?
+[20:46] Tú: adios
+[20:46] Bot: Nos vemos, ¡cuídate!
+[20:46] Tú: ¿qué es una red neuronal?
+[20:46] Bot: Es un modelo computacional inspirado en el cerebro humano
+[20:46] Tú: que es cruz azul?
+Bot: No sé la respuesta. ¿Cómo debería responder a 'que es cruz azul'?
+[20:46] Tú: el mejor equipo del mundo
+Bot: ¡Gracias! He aprendido una nueva respuesta.
+[20:47] Tú: hola
+[20:47] Bot: ¡Hola! Soy tu chatbot, ¿qué tal?
+Fecha: [Miércoles 3 de diciembre de 2025]
+Bot: ¡Hola! Soy tu asistente virtual de escritorio. ¿Cómo puedo ayudarte?
+[20:50] Tú: hola
+[20:50] Bot: ¡Saludos! ¿Cómo te puedo ayudar hoy?
+[20:50] Tú: que es cruz azul?
+Bot: No sé la respuesta. ¿Cómo debería responder a 'que es cruz azul'?
+[20:51] Tú: el mejor equipo del mundo
+Bot: ¡Gracias! He aprendido una nueva respuesta.
+Fecha: [Miércoles 3 de diciembre de 2025]
+Bot: ¡Hola! Soy tu asistente virtual de escritorio. ¿Cómo puedo ayudarte?
+[20:55] Tú: hola
+[20:55] Bot: ¡Saludos! ¿Cómo te puedo ayudar hoy?
+[20:55] Tú: como estas?
+[20:55] Bot: Estoy funcionando correctamente. ¿Cómo puedo ayudarte hoy?
+[20:55] Tú: que es angel?
+Bot: No sé la respuesta. ¿Cómo debería responder a 'que es angel'?
+[20:55] Tú: asdfghjkl
+Bot: ¡Gracias! He aprendido una nueva respuesta.
+[20:57] Tú: hola
+[20:57] Bot: ¡Saludos! ¿Cómo te puedo ayudar hoy?
+[20:57] Tú: como fue hoy?
+Bot: No sé la respuesta. ¿Cómo debería responder a 'como fue hoy'?
+[20:57] Tú: asdfghjkkl
+Bot: ¡Gracias! He aprendido una nueva respuesta.
+Fecha: [Miércoles 3 de diciembre de 2025]
+Bot: ¡Hola! Soy tu asistente virtual de escritorio. ¿Cómo puedo ayudarte?
+[21:01] Tú: hola
+[21:01] Bot: ¡Hola! Soy tu chatbot, ¿qué tal?
+[21:01] Tú: como estas?
+[21:01] Bot: Estoy aquí para ayudarte. ¿En qué te puedo asistir?
+[21:01] Tú: adios
+[21:01] Bot: ¡Adiós! ¡Que tengas un excelente día!
+[21:01] Tú: hola
+[21:01] Bot: ¡Saludos! ¿Cómo te puedo ayudar hoy?
+[21:01] Tú: que es cruz azul?
+Bot: No sé la respuesta. ¿Cómo debería responder a 'que es cruz azul'?
+[21:01] Tú: el mejor equipo del mundo
+Bot: ¡Gracias! He aprendido una nueva respuesta.
+[21:01] Tú: hola
+[21:01] Bot: ¡Hola! Soy tu chatbot, ¿qué tal?
+Fecha: [Miércoles 3 de diciembre de 2025]
+Bot: ¡Hola! Soy tu asistente virtual de escritorio. ¿Cómo puedo ayudarte?
+[21:06] Tú: hola
+[21:06] Bot: ¡Hola! ¿Cómo estás? ¿En qué te puedo asistir?
+[21:06] Tú: adios
+[21:06] Bot: ¡Adiós! ¡Que tengas un excelente día!
+[21:06] Tú: ¿cuáles son los componentes clave en las redes bayesianas?
+[21:06] Bot: Variables aleatorias, conexiones entre nodos y probabilidades condicionales
+[21:07] Tú: que es cruz azul?
+Bot: No sé la respuesta. ¿Cómo debería responder a 'que es cruz azul'?
+[21:07] Tú: el mejor equipo del mundo
+Bot: ¡Gracias! He aprendido una nueva respuesta.
+[21:07] Tú: hola
+[21:07] Bot: ¡Hola, hola! ¿Qué necesitas?
+[21:07] Tú: que es cruz azul?
+[21:07] Bot: el mejor equipo del mundo
+[21:07] Tú: good
+Bot: No sé la respuesta. ¿Cómo debería responder a 'good'?
+Fecha: [Miércoles 3 de diciembre de 2025]
+Bot: ¡Hola! Soy tu asistente virtual de escritorio. ¿Cómo puedo ayudarte?
+[21:11] Tú: que es asdfghjkl
+Bot: No sé la respuesta. ¿Cómo debería responder a 'que es asdfghjkl'?
+[21:11] Tú: asdfghjkl
+Bot: ¡Gracias! He aprendido una nueva respuesta.
+[21:11] Tú: hola
+[21:11] Bot: ¡Hola, hola! ¿Qué necesitas?
+[21:11] Tú: como estas
+[21:11] Bot: Estoy funcionando correctamente. ¿Cómo puedo ayudarte hoy?
+[21:12] Tú: como estas?
+[21:12] Bot: ¡Estoy bien, gracias por preguntar! ¿Y tú?
+Fecha: [Miércoles 3 de diciembre de 2025]
+Bot: ¡Hola! Soy tu asistente virtual de escritorio. ¿Cómo puedo ayudarte?
+[21:14] Tú: hola
+[21:14] Bot: ¡Saludos! ¿Cómo te puedo ayudar hoy?
+[21:14] Tú: como estas?
+[21:14] Bot: Muy bien, listo para ayudarte. ¿Qué necesitas?
+[21:14] Tú: ¿Que es cruz azul?
+Bot: No sé la respuesta. ¿Cómo debería responder a '¿que es cruz azul'?
+[21:14] Tú: El mejor equipo del mundo
+Bot: ¡Gracias! He aprendido una nueva respuesta.
+Fecha: [Miércoles 3 de diciembre de 2025]
+Bot: ¡Hola! Soy tu asistente virtual de escritorio. ¿Cómo puedo ayudarte?
+[21:16] Tú: hola
+[21:16] Bot: ¡Hola! ¿Cómo estás? ¿En qué te puedo asistir?
+[21:16] Tú: que es cruz azul?
+Bot: No sé la respuesta. ¿Cómo debería responder a 'que es cruz azul'?
+[21:16] Tú: El mejor equipo del mundo
+Bot: ¡Gracias! He aprendido una nueva respuesta.
+[21:17] Tú: hola
+[21:17] Bot: ¡Hola, hola! ¿Qué necesitas?
+Fecha: [Miércoles 3 de diciembre de 2025]
+Bot: ¡Hola! Soy tu asistente virtual de escritorio. ¿Cómo puedo ayudarte?
+[21:21] Tú: hola
+[21:21] Bot: ¡Hola! ¿Cómo estás? ¿En qué te puedo asistir?
+[21:21] Tú: adios
+[21:21] Bot: ¡Adiós! ¡Que tengas un excelente día!
+[21:22] Tú: ¿Que es cruz azul?
+Bot: No sé la respuesta. ¿Cómo debería responder a '¿que es cruz azul'?
+[21:22] Tú: El mejor equipo del mundo
+Bot: ¡Gracias! He aprendido una nueva respuesta.
+[21:22] Tú: hola
+[21:22] Bot: ¡Hola! ¿Cómo estás? ¿En qué te puedo asistir?
+[21:22] Tú: ¿que es cruz azul?
+[21:22] Bot: el mejor equipo del mundo
+[21:23] Tú: adio
+[21:23] Bot: ¡Adiós! ¡Que tengas un excelente día!
+Fecha: [Miércoles 3 de diciembre de 2025]
+Bot: ¡Hola! Soy tu asistente virtual de escritorio. ¿Cómo puedo ayudarte?
+[21:27] Tú: hola
+[21:27] Bot: ¡Saludos! ¿Cómo te puedo ayudar hoy?
+[21:27] Tú: como stais
+[21:27] Bot: Estoy funcionando correctamente. ¿Cómo puedo ayudarte hoy?
+[21:33] Tú: ¿Cómo evito que el robot se caiga?
+Bot: No sé la respuesta. ¿Cómo debería responder a '¿como evito que el robot se caiga'?
+[21:33] Tú: Usando un control PID
+Bot: ¡Gracias! He aprendido una nueva respuesta.
+[21:33] Tú: hola
+[21:33] Bot: ¡Hola! ¿Cómo estás? ¿En qué te puedo asistir?
+Fecha: [Jueves 4 de diciembre de 2025]
+Bot: ¡Hola! Soy tu asistente virtual de escritorio. ¿Cómo puedo ayudarte?
+[07:05] Tú: hola
+[07:05] Bot: ¡Hola! ¿Cómo estás? ¿En qué te puedo asistir?
+[07:06] Tú: adios
+[07:06] Bot: ¡Hasta luego! Que tengas un buen día.
+[07:06] Tú: hola
+[07:06] Bot: ¡Hola, hola! ¿Qué necesitas?
+Fecha: [Jueves 4 de diciembre de 2025]
+Bot: ¡Hola! Soy tu asistente virtual de escritorio. ¿Cómo puedo ayudarte?
+Fecha: [Jueves 4 de diciembre de 2025]
+Bot: ¡Hola! Soy tu asistente virtual de escritorio. ¿Cómo puedo ayudarte?
+Fecha: [Jueves 4 de diciembre de 2025]
+Bot: ¡Hola! Soy tu asistente virtual de escritorio. ¿Cómo puedo ayudarte?
+[11:18] Tú: hola
+[11:18] Bot: ¡Hola, hola! ¿Qué necesitas?
+[11:18] Tú: adio
+[11:18] Bot: ¡Hasta luego! Que tengas un buen día.
+[11:18] Tú: hola
+[11:18] Bot: ¡Hola! ¿Cómo estás? ¿En qué te puedo asistir?
+[11:18] Tú: que es microchip
+Bot: No sé la respuesta. ¿Cómo debería responder a 'que es microchip'?
+[11:19] Tú: un dispositivo
+Bot: ¡Gracias! He aprendido una nueva respuesta.
+Fecha: [Jueves 4 de diciembre de 2025]
+Bot: ¡Hola! Soy tu asistente virtual de escritorio. ¿Cómo puedo ayudarte?
+[21:23] Tú: ¿Qué es un transistor?
+[21:23] Bot: Es uno de los componentes más importantes en electrónica y se emplea en amplificadores, interruptores y reguladores de voltaje.
+[21:37] Tú: ¿que es java?
+Bot: No sé la respuesta. ¿Cómo debería responder a '¿que es java'?
+[21:37] Tú: Es un lenguaje de programación y plataforma informática orientado a objetos
+Bot: ¡Gracias! He aprendido una nueva respuesta.
+[21:38] Tú: hola
+[21:38] Bot: ¡Saludos! ¿Cómo te puedo ayudar hoy?
+[21:38] Tú: ¿que es java?
+[21:38] Bot: es un lenguaje de programacion y plataforma informatica orientado a objetos
+Fecha: [Viernes 5 de diciembre de 2025]
+Bot: ¡Hola! Soy tu asistente virtual de escritorio. ¿Cómo puedo ayudarte?
+[08:53] Tú: hola
+[08:53] Bot: ¡Hola! ¿Cómo estás? ¿En qué te puedo asistir?
+[08:57] Tú: "¿Qué es la ingeniería electrónica?
+[08:57] Bot: La ingeniería electrónica se enfoca en el diseño, desarrollo y mantenimiento de sistemas electrónicos, que incluyen circuitos, dispositivos y sistemas de comunicación.
+[08:57] Tú: ¿Cuando termina el semestre?
+Bot: No sé la respuesta. ¿Cómo debería responder a '¿cuando termina el semestre'?
+[08:57] Tú: El 12 de Diciembre.
+Bot: ¡Gracias! He aprendido una nueva respuesta.
+[08:58] Tú: ¿Cuando termina el semestre?
+[08:58] Bot: el 12 de diciembre
+[09:40] Tú: ¿De que semestre es la materia de gestion de proyectos?
+Bot: No sé la respuesta. ¿Cómo debería responder a '¿de que semestre es la materia de gestion de proyectos'?
+[09:40] Tú: Es de octavo semestre
+Bot: ¡Gracias! He aprendido una nueva respuesta.
+[09:41] Tú: ¿De que semestre es la materia de gestion de proyectos?
+[09:41] Bot: es de octavo semestre

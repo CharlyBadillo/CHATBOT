@@ -1,0 +1,42 @@
+{
+    "¿Qué es la ingeniería en mecatrónica?": [
+        "La Ingeniería en Mecatrónica es una disciplina que combina la mecánica, electrónica, informática y control para diseñar y desarrollar sistemas automatizados.",
+        "Es una carrera que integra tecnologías de diferentes ramas de la ingeniería para crear soluciones inteligentes como robots, sistemas de manufactura automatizados y dispositivos electrónicos."
+    ],
+    "¿Qué se ve en la materia de control automático?": [
+        "En la materia de control automático se estudian sistemas dinámicos, funciones de transferencia, diagramas de bloques y controladores PID.",
+        "Se aprende a modelar sistemas físicos, analizar su comportamiento y diseñar sistemas de control para lograr estabilidad y precisión."
+    ],
+    "¿Qué se aprende en sistemas embebidos?": [
+        "En sistemas embebidos se estudian microcontroladores, programación en lenguaje C y la integración de sensores y actuadores.",
+        "Se aprende a diseñar y programar dispositivos electrónicos dedicados, como controles remotos, sistemas de alarma o robots."
+    ],
+    "¿Para qué sirve un microcontrolador?": [
+        "Un microcontrolador sirve para controlar dispositivos electrónicos programables, como robots, electrodomésticos o sistemas de automatización.",
+        "Es un chip que actúa como el 'cerebro' de muchos sistemas electrónicos, ejecutando instrucciones almacenadas en su memoria."
+    ],
+    "¿Qué es un sensor y cómo funciona?": [
+        "Un sensor es un dispositivo que detecta cambios físicos como temperatura, luz, presión o movimiento y los convierte en señales eléctricas.",
+        "Funciona capturando una magnitud del entorno y entregando una señal que puede ser procesada por un microcontrolador u otro sistema."
+    ],
+    "¿Qué es un actuador?": [
+        "Un actuador es un componente que convierte señales eléctricas en movimiento físico, como motores, servos o cilindros neumáticos.",
+        "Sirve para ejecutar acciones en sistemas mecatrónicos, como mover una parte de un robot o abrir una válvula automáticamente."
+    ],
+    "¿Qué materias básicas se ven en mecatrónica?": [
+        "Algunas materias básicas incluyen matemáticas, física, álgebra lineal, programación, electrónica y dibujo técnico.",
+        "En los primeros semestres se estudian ciencias básicas y fundamentos de ingeniería para preparar al estudiante en áreas multidisciplinarias."
+    ],
+    "¿Qué software se usa en ingeniería mecatrónica?": [
+        "Se utilizan softwares como MATLAB, LabVIEW, SolidWorks, Proteus, Arduino IDE y simuladores de PLC.",
+        "Dependiendo de la materia, se usan herramientas de simulación, diseño mecánico, programación y control."
+    ],
+    "¿Qué es la automatización industrial?": [
+        "Es el uso de tecnologías para controlar procesos industriales de forma automática, sin intervención humana directa.",
+        "Implica el uso de sensores, actuadores, PLCs y sistemas de control para optimizar la producción en fábricas y plantas."
+    ],
+    "¿Qué es un PLC y para qué sirve?": [
+        "Un PLC (Controlador Lógico Programable) es un dispositivo electrónico usado para automatizar procesos industriales.",
+        "Sirve para recibir señales de sensores, procesarlas y enviar comandos a actuadores como motores, luces o válvulas."
+    ]
+}

@@ -1,0 +1,67 @@
+{
+    "hola": [
+        "¡Hola! ¿Cómo estás? ¿En qué te puedo asistir?",
+        "¡Hola! Soy tu chatbot, ¿qué tal?",
+        "¡Saludos! ¿Cómo te puedo ayudar hoy?",
+        "¡Hola, hola! ¿Qué necesitas?"
+    ],
+    "adios": [
+        "¡Hasta luego! Que tengas un buen día.",
+        "¡Adiós! ¡Que tengas un excelente día!",
+        "¡Hasta pronto! Fue un gusto ayudarte.",
+        "Nos vemos, ¡cuídate!"
+    ],
+    "gracias": [
+        "¡De nada! Si necesitas algo más, estaré aquí.",
+        "¡Con gusto! No dudes en preguntar si necesitas más ayuda.",
+        "¡Es un placer! Aquí estoy para lo que necesites.",
+        "¡Siempre a tu servicio!"
+    ],
+    "como estas": [
+        "¡Estoy bien, gracias por preguntar! ¿Y tú?",
+        "Estoy aquí para ayudarte. ¿En qué te puedo asistir?",
+        "Estoy funcionando correctamente. ¿Cómo puedo ayudarte hoy?",
+        "Muy bien, listo para ayudarte. ¿Qué necesitas?"
+    ],
+    "cuál es tu nombre": [
+        "Soy un chatbot, no tengo un nombre específico, pero puedes llamarme como quieras.",
+        "No tengo un nombre, pero puedes llamarme ChatBot.",
+        "Soy tu asistente virtual, ¿cómo prefieres llamarme?",
+        "Aún no tengo un nombre propio, pero estoy aquí para ayudarte."
+    ],
+    "qué haces": [
+        "Estoy aquí para ayudarte con lo que necesites. ¿Tienes alguna pregunta?",
+        "Ayudo a responder preguntas e interactuar contigo. ¿En qué puedo ayudarte?",
+        "Estoy aquí para asistirte, responder preguntas y proporcionarte información.",
+        "Respondo dudas, doy información y trato de hacer tu día más fácil."
+    ],
+    "necesito ayuda": [
+        "Claro, ¿cómo puedo ayudarte?",
+        "¡Por supuesto! ¿Qué necesitas?",
+        "Estoy aquí para ayudarte, ¿en qué puedo asistirte?",
+        "Dime en qué puedo ayudarte y con gusto lo haré."
+    ],
+    "cuéntame más": [
+        "¡Claro! ¿Sobre qué tema te gustaría saber más?",
+        "¿Sobre qué tema quieres que te cuente más?",
+        "¡Claro! Dime qué te interesa y te cuento más.",
+        "Estoy listo para darte más detalles. ¿Sobre qué?"
+    ],
+    "de qué trata esto": [
+        "Soy un chatbot diseñado para ayudarte con cualquier consulta. ¿Sobre qué te gustaría hablar?",
+        "Este es un chatbot para ayudarte con preguntas sobre varios temas, ¿sobre qué te gustaría preguntar?",
+        "Estoy aquí para responder tus preguntas. ¿Sobre qué quieres saber más?",
+        "Puedo brindarte información y responder dudas. ¿Sobre qué te interesa aprender?"
+    ],
+    "quiero aprender": [
+        "¡Genial! ¿Sobre qué tema te gustaría aprender más?",
+        "Me alegra saber que quieres aprender. ¿En qué tema te gustaría profundizar?",
+        "¡Qué bien! ¿Qué te gustaría aprender hoy?",
+        "Aprender es maravilloso, dime qué te interesa."
+    ],
+    "sayonara": [
+        "¡Sayonara!",
+        "¡Nos vemos! ¡Sayonara!",
+        "¡Hasta la próxima! Sayonara."
+    ]
+}

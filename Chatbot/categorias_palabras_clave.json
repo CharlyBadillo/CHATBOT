@@ -1,0 +1,84 @@
+{
+    "Comportamiento del Chatbot": [
+        "hola", "buenos días", "buenas tardes", "buenas noches", "saludo", "bienvenido", "cómo estás", "qué tal",
+        "adiós", "hasta luego", "chau", "gracias", "por favor", "lo siento", "disculpa", "estoy aquí para ayudarte",
+        "ayuda", "necesito ayuda", "puedes ayudarme", "me puedes ayudar", "gracias por tu ayuda", "hasta pronto",
+        "cuál es tu nombre", "qué haces", "quién eres", "cuéntame más", "quiero saber más", "de qué trata esto",
+        "necesito información", "cómo funciona", "funciona", "por qué no sabes eso", "¿quién desarrolló esto?",
+        "quiero aprender", "dime más", "quiero saber", "qué sabes", "hablame de", "sayonara"
+    ],
+
+    "Ingeniería en sistemas computacionales": [
+        "programación", "python", "java", "código", "algoritmo", "software", "hardware", "red",
+        "router", "base de datos", "sql", "linux", "windows", "inteligencia artificial", "seguridad"
+    ],
+    
+    "Ingeniería en Mecatrónica": [
+        "robótica", "automatización", "sensores", "actuadores", "arduino", "raspberry pi", "robots",
+        "PLC", "control automático", "mecatrónica", "microcontroladores", "visión artificial", "motores",
+        "impresión 3D", "drones"
+    ],
+
+    "Ingeniería en Electrónica": [
+        "circuitos", "componentes", "transistores", "resistores", "condensadores", "diodos", "microcontroladores",
+        "osciloscopio", "PCB", "electrónica digital", "electrónica analógica", "instrumentación", "sensores",
+        "actuadores", "energía"
+    ],
+
+    "Arquitectura": [
+        "planos", "autocad", "revit", "diseño", "maquetas", "estructuras", "materiales", "urbanismo",
+        "zonificación", "habitabilidad", "renderizado", "croquis", "construcción", "topografía", "ergonomía"
+    ],
+
+    "Ingeniería en sistemas automotrices": [
+        "motor", "transmisión", "frenos", "suspensión", "dirección", "diagnóstico", "OBD", "eléctrico",
+        "inyección", "vehículos híbridos", "vehículos eléctricos", "baterías", "aerodinámica", "combustibles", "emisiones"
+    ],
+
+    "Ingeniería ferroviaria": [
+        "trenes", "vías", "locomotoras", "metro", "tranvía", "alta velocidad", "señalización", "electrificación",
+        "estaciones", "mantenimiento", "balasto", "carriles", "túneles", "seguridad", "automatización"
+    ],
+
+    "Licenciatura en administración": [
+        "empresa", "liderazgo", "marketing", "recursos humanos", "proyectos", "planificación", "gestión",
+        "evaluación", "estrategia", "organización", "costos", "presupuestos", "negociación", "ética", "emprendimiento"
+    ],
+
+    "Contador público": [
+        "contabilidad", "balance", "estado de resultados", "flujo de efectivo", "activos", "pasivos", "capital",
+        "impuestos", "ISR", "IVA", "SAT", "auditoría", "fiscalización", "nómina", "dictamen"
+    ],
+
+    "Matemáticas": [
+        "álgebra", "cálculo", "geometría", "trigonometría", "ecuaciones", "funciones", "derivadas",
+        "integrales", "probabilidad", "estadística", "matrices", "vectores", "límites", "discretas", "transformadas"
+    ],
+
+    "Física": [
+        "dinámica", "cinemática", "energía", "movimiento", "fuerzas", "masa", "aceleración", "electricidad",
+        "corriente", "resistencia", "óptica", "electromagnetismo", "leyes de Newton", "trabajo", "circuitos"
+    ],
+
+    "Química": [
+        "tabla periódica", "átomos", "moléculas", "reacciones", "enlace", "ácidos", "bases", "pH",
+        "compuestos", "estado de la materia", "valencia", "estequiometría", "soluciones", "nomenclatura", "química orgánica"
+    ],
+
+    "Introducción a la Ingeniería": [
+        "ingeniería", "tipos", "ética", "proyectos", "historia", "método científico", "decisiones",
+        "problemas", "soluciones", "tecnología", "profesión", "innovación", "desarrollo", "análisis", "aplicaciones"
+    ],
+
+    "Comunicación Oral y Escrita / Redacción Técnica": [
+        "comunicación", "escritura", "presentaciones", "redacción", "ortografía", "gramática", "informe",
+        "ensayo", "expresión oral", "técnicas", "lenguaje técnico", "síntesis", "argumentación", "vocabulario", "claridad"
+    ],
+
+    "Administración / Fundamentos de economía": [
+        "administración", "empresa", "organización", "liderazgo", "recursos", "producción", "finanzas",
+        "costos", "planeación", "gestión", "economía", "mercado", "presupuesto", "eficiencia", "estrategia"
+    ],
+
+    "respuesta agregada": []
+}

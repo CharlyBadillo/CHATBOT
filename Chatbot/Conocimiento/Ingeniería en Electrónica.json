@@ -1,0 +1,58 @@
+{
+    "¿Qué es la ingeniería electrónica?": [
+        "La ingeniería electrónica se enfoca en el diseño, desarrollo y mantenimiento de sistemas electrónicos, que incluyen circuitos, dispositivos y sistemas de comunicación.",
+        "Es una carrera que abarca desde el diseño de componentes electrónicos hasta sistemas complejos de comunicaciones y control."
+    ],
+    "¿Qué se estudia en la materia de circuitos electrónicos?": [
+        "En esta materia se estudian componentes electrónicos como resistores, condensadores, transistores y su comportamiento en los circuitos eléctricos.",
+        "Se aprende a analizar y diseñar circuitos electrónicos aplicando las leyes de Kirchhoff, la Ley de Ohm y otros principios fundamentales."
+    ],
+    "¿Qué es un transistor?": [
+        "Un transistor es un dispositivo electrónico utilizado para amplificar o conmutar señales eléctricas.",
+        "Es uno de los componentes más importantes en electrónica y se emplea en amplificadores, interruptores y reguladores de voltaje."
+    ],
+    "¿Qué es un diodo y cómo funciona?": [
+        "Un diodo es un componente que permite el paso de corriente eléctrica en una sola dirección, actuando como una especie de válvula.",
+        "Los diodos se utilizan en rectificadores de corriente alterna a corriente continua y en circuitos de protección contra sobrevoltajes."
+    ],
+    "¿Qué es un amplificador operacional?": [
+        "Un amplificador operacional (op-amp) es un componente electrónico que amplifica la diferencia de voltaje entre dos entradas.",
+        "Se usa en aplicaciones como amplificación de señales, filtros activos, comparadores y generadores de señales."
+    ],
+    "¿Qué es la modulación de señales?": [
+        "La modulación es el proceso de variar una señal portadora, como una onda de radio, para transmitir información.",
+        "En comunicaciones electrónicas, la modulación permite mejorar la transmisión, evitar interferencias y transportar datos de forma eficiente."
+    ],
+    "¿Qué es un sistema de comunicación?": [
+        "Un sistema de comunicación electrónica permite transmitir información entre dos o más puntos mediante señales eléctricas.",
+        "Incluye transmisores, receptores, antenas y moduladores que permiten enviar datos como voz, video o texto."
+    ],
+    "¿Qué es un circuito integrado?": [
+        "Un circuito integrado (IC) es un chip que contiene componentes electrónicos miniaturizados como transistores, resistores y diodos.",
+        "Se utiliza para realizar funciones específicas dentro de un dispositivo, como procesamiento, control o amplificación."
+    ],
+    "¿Qué es la electrónica digital?": [
+        "La electrónica digital se encarga del estudio de sistemas que operan con señales discretas, como 0 y 1.",
+        "Es fundamental para el diseño de computadoras, microcontroladores y sistemas de comunicación digital."
+    ],
+    "¿Qué es un microcontrolador?": [
+        "Un microcontrolador es un pequeño procesador programable capaz de controlar dispositivos electrónicos mediante instrucciones.",
+        "Se utiliza en proyectos como robots, sistemas embebidos, electrodomésticos y automatización en general."
+    ],
+    "¿Cómo se calcula la resistencia en un circuito?": [
+        "La resistencia se calcula usando la Ley de Ohm, que establece que R = V / I (resistencia = voltaje dividido entre corriente).",
+        "Se mide en ohmios y se utiliza para controlar cuánta corriente fluye por un circuito eléctrico."
+    ],
+    "¿Qué es la potencia eléctrica?": [
+        "La potencia eléctrica es la tasa a la que la energía eléctrica se transforma en trabajo. Se calcula como P = V * I (voltaje por corriente).",
+        "Se mide en vatios y determina cuánta energía consume o entrega un circuito."
+    ],
+    "¿Qué son las antenas?": [
+        "Las antenas son dispositivos que transmiten o reciben ondas electromagnéticas, como ondas de radio o microondas.",
+        "Se usan en sistemas de comunicación como radios, televisores, redes inalámbricas y teléfonos móviles."
+    ],
+    "¿Qué es un osciloscopio?": [
+        "Un osciloscopio es un instrumento que permite observar y analizar señales eléctricas mostrando su forma de onda en función del tiempo.",
+        "Permite medir parámetros como amplitud, frecuencia, periodo, ruidos y distorsiones en una señal."
+    ]
+}

@@ -1,0 +1,103 @@
+{
+    "¿qué es ingeniería en sistemas computacionales?": [
+        "La Ingeniería en Sistemas Computacionales es una disciplina que se enfoca en el diseño, desarrollo, implementación y gestión de sistemas de software y hardware, además de la creación de soluciones tecnológicas.",
+        "Es la carrera que combina conocimientos de programación, matemáticas, redes y arquitectura de computadoras para resolver problemas mediante la tecnología.",
+        "Es una carrera que se ocupa de los sistemas informáticos y su integración, gestionando tanto el software como el hardware para crear soluciones tecnológicas.",
+        "También implica el uso de metodologías ágiles, prácticas de ingeniería de software y conocimientos de ciberseguridad para crear sistemas confiables y seguros."
+    ],
+    "¿qué hace un ingeniero en sistemas computacionales?": [
+        "Un ingeniero en sistemas computacionales diseña, desarrolla y mantiene sistemas informáticos, desde aplicaciones móviles hasta servidores y redes empresariales.",
+        "Puede encargarse de analizar requerimientos de software, crear bases de datos, programar soluciones a medida y asegurar la seguridad de la información.",
+        "Implementa soluciones tecnológicas optimizando recursos computacionales en distintas áreas como banca, salud, educación y entretenimiento."
+    ],
+    "¿qué estudia un ingeniero en sistemas computacionales?": [
+        "Un ingeniero en sistemas computacionales estudia programación, redes, bases de datos, sistemas operativos, inteligencia artificial, algoritmos y arquitectura de computadoras, entre otras áreas.",
+        "Los ingenieros en sistemas computacionales se forman en áreas como desarrollo de software, hardware, redes, administración de bases de datos y ciberseguridad.",
+        "En esta carrera se estudian lenguajes de programación, estructuras de datos, redes de computadoras, seguridad informática y diseño de sistemas, entre otras asignaturas.",
+        "También se incluyen materias de fundamentos matemáticos, lógica computacional, diseño de interfaces, pruebas de software y administración de proyectos."
+    ],
+    "¿cuáles son las salidas profesionales de ingeniería en sistemas computacionales?": [
+        "Un ingeniero en sistemas computacionales puede trabajar en áreas como desarrollo de software, administración de redes, ciberseguridad, bases de datos o inteligencia artificial.",
+        "Las salidas laborales incluyen roles como desarrollador de software, administrador de redes, ingeniero de seguridad informática y arquitecto de sistemas, entre otros.",
+        "Algunos de los campos laborales son el diseño de aplicaciones, administración de infraestructura tecnológica y análisis de datos en empresas de tecnología.",
+        "También puede desempeñarse como consultor tecnológico, administrador de servidores, ingeniero en pruebas, analista de sistemas o desarrollador web."
+    ],
+    "¿qué es un algoritmo?": [
+        "Un algoritmo es un conjunto de instrucciones o pasos definidos que se siguen para realizar una tarea o resolver un problema específico.",
+        "Es una secuencia ordenada de operaciones que permiten resolver un problema de manera eficiente y eficaz.",
+        "Un algoritmo es un procedimiento que se puede implementar en un programa de computadora para solucionar un determinado problema.",
+        "En programación, un algoritmo define la lógica que una máquina debe seguir para ejecutar una tarea correctamente."
+    ],
+    "¿qué lenguajes de programación se aprenden en ingeniería en sistemas?": [
+        "En esta carrera se aprenden lenguajes como Python, Java, C++, C# y SQL, entre otros.",
+        "Los lenguajes más comunes en Ingeniería en Sistemas Computacionales son Python, Java, C++ y PHP, dependiendo de la especialización.",
+        "Aprendes lenguajes de programación como Java, Python, JavaScript, C++ y otros utilizados para desarrollo web y aplicaciones.",
+        "También se incluyen lenguajes de bajo nivel como ensamblador y de bases de datos como SQL."
+    ],
+    "¿qué es una base de datos?": [
+        "Una base de datos es un sistema organizado para almacenar, gestionar y recuperar información de manera eficiente.",
+        "Una base de datos es una colección estructurada de datos que puede ser accedida y gestionada de manera rápida y eficaz a través de un software de gestión.",
+        "Es un sistema que permite almacenar datos de manera organizada y que facilita la consulta, modificación y actualización de la información.",
+        "Existen distintos tipos como relacionales, documentales o distribuidas, dependiendo de su estructura y forma de acceso."
+    ],
+    "¿qué es ciberseguridad?": [
+        "La ciberseguridad es el conjunto de prácticas, tecnologías y procesos diseñados para proteger sistemas, redes y datos de posibles ataques o accesos no autorizados.",
+        "Es la disciplina que se encarga de proteger la infraestructura digital contra amenazas como el hacking, virus, malware y otros ataques cibernéticos.",
+        "Ciberseguridad implica proteger la información y los sistemas informáticos mediante medidas como la criptografía, firewalls y políticas de seguridad.",
+        "Es fundamental en el entorno digital actual para preservar la confidencialidad, integridad y disponibilidad de los datos."
+    ],
+    "¿qué es la inteligencia artificial?": [
+        "La inteligencia artificial (IA) es un campo de la informática que busca crear máquinas capaces de simular procesos cognitivos humanos como el aprendizaje y la resolución de problemas.",
+        "Es una rama de la computación que se enfoca en desarrollar sistemas que puedan realizar tareas que normalmente requieren inteligencia humana, como el reconocimiento de patrones.",
+        "La IA implica diseñar algoritmos y modelos que permitan a las máquinas aprender de los datos, mejorar su rendimiento y tomar decisiones autónomas.",
+        "Incluye áreas como machine learning, redes neuronales, visión por computadora y procesamiento del lenguaje natural."
+    ],
+    "¿qué es la programación?": [
+        "La programación es el uso de lenguajes informáticos para imprimir en un sistema computacional funciones y procesos deseados.",
+        "La programación consiste en crear instrucciones para que una computadora realice tareas específicas.",
+        "Es una habilidad clave en informática que permite construir software, automatizar procesos y desarrollar aplicaciones interactivas.",
+        "Mediante la programación se pueden desarrollar videojuegos, sistemas operativos, aplicaciones móviles y sitios web."
+    ],
+    "¿qué es VirtualBox?": [
+        "VirtualBox es una aplicación que sirve para crear máquinas virtuales con instalaciones de sistemas operativos. Esto quiere decir que si tienes un ordenador con Windows, GNU/Linux o incluso macOS, puedes crear una máquina virtual con cualquier otro sistema operativo para utilizarlo dentro del que estés usando."
+    ],
+    "¿qué son las estructuras de control?": [
+        "Las estructuras de control son herramientas fundamentales en programación que permiten gestionar el flujo de ejecución de un programa."
+    ],
+    "¿qué es un simulador 8085?": [
+        "Un simulador 8085 es un software que permite a los usuarios simular la ejecución de programas en el microprocesador Intel 8085. Estos simuladores son útiles para estudiantes de electrónica y programación, ya que permiten practicar programación en ensamblador sin necesidad de hardware físico."
+    ],
+    "¿qué es fragmentación de memoria?": [
+        "La fragmentación de la memoria puede ser causada por varios factores. Una causa común es la asignación y desasignación de memoria: cuando una aplicación solicita memoria, el sistema operativo asigna un bloque lo suficientemente grande, pero cuando la aplicación ya no lo necesita, puede no devolverlo. Esto genera pequeños fragmentos dispersos que dificultan asignar bloques grandes."
+    ],
+    "¿qué enfoque utiliza la inteligencia artificial para resolver problemas complejos?": [
+        "Lógica y razonamiento"
+    ],
+    "¿para qué se utilizan los mapas conceptuales en la IA?": [
+        "Para representar visualmente el conocimiento"
+    ],
+    "¿qué característica define una red semántica en IA?": [
+        "Uso de nodos y enlaces para representar conocimiento"
+    ],
+    "¿qué tipo de lógica se usa en el conocimiento no monótono?": [
+        "Lógica difusa, lógica modal y lógica predictiva"
+    ],
+    "¿qué es un protocolo de red?": [
+        "Un protocolo de red es un conjunto de normas que se deben seguir para realizar una comunicación o un tendido de red. Un ejemplo es el modelo OSI."
+    ],
+    "¿para qué se utiliza el teorema de Bayes en la IA?": [
+        "Para actualizar probabilidades a partir de nueva evidencia"
+    ],
+    "¿qué es una red neuronal?": [
+        "Es un modelo computacional inspirado en el cerebro humano"
+    ],
+    "¿qué método de IA se basa en la teoría de probabilidades?": [
+        "Razonamiento bayesiano"
+    ],
+    "¿cuál es una ventaja del razonamiento probabilístico sobre el razonamiento determinista?": [
+        "El manejo de la incertidumbre"
+    ],
+    "¿cuáles son los componentes clave en las redes bayesianas?": [
+        "Variables aleatorias, conexiones entre nodos y probabilidades condicionales"
+    ]
+}
